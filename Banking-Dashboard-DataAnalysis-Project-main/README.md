@@ -9,7 +9,7 @@ An end-to-end Data Analytics project that leverages **SQL**, **Python**, and **P
 - **Industry Domain:** Retail Banking  
 - **Role Played:** Data Analyst & Business Problem Solver  
 - **Tools Used:** PostgreSQL, Python (Pandas, Seaborn, Plotly), Power BI  
-- **Techniques Applied:** SQL Window Functions, EDA, Segmentation, CLV, Time Series, Rolling Averages, KPI, Dashboards , Slicers, Filters
+- **Techniques Applied:** SQL Window Functions, EDA, Segmentation, CLV, Time Series, Rolling Averages, KPI, Dashboards , Slicers, Filters.
 
 ---
 
